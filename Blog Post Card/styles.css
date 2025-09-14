@@ -1,0 +1,53 @@
+body {
+    background-image: url(https://cdn.pixabay.com/photo/2022/01/28/18/32/leaves-6975462_1280.png);
+    font-family: Helvetica, sans-serif;
+}
+
+.blog-post-card {
+    background-color: white;
+    width: 350px;
+    height: 450px;
+    margin: 30px auto 0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.post-content {
+    padding: 0px;
+}
+
+.post-img {
+    object-fit: cover;
+    width: 100%;
+    height: 50%;
+    border-radius: 20px 20px 0 0;
+    border-bottom: 1px solid black;
+}
+
+.post-title {
+    margin: 15px;
+    color: darkslategray;
+}
+
+.post-excerpt {
+    width: 80%;
+    margin: 0 auto;
+    color: rgb(40, 40, 40);
+}
+
+a.read-more {
+    background-color: darkslategray;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    width: 90px;
+    height: 20px;
+    padding: 10px;
+    border-radius: 7px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+a.read-more:hover {
+    background-color: rgb(114, 114, 114);
+}

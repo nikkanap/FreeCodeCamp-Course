@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Survey Form</title>
+    </head>
+        
+    <body>
+        <header>
+            <h1 id="title">Canteen Cafe Survey Form</h1>
+            <p id="description">Good day! Welcome to this Canteen Cafe Survey Form where you'll be answering some questions regarding the potential of opening up a cafe within the university, as well as food preferences and menu options for said cafe.</p>
+        </header>
+        <main>
+            <form id="survey-form">
+                <!-- Fieldset for personal info -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name" id="name-label">Name (required): </label>
+                    <input type="text" id="name" name="name" placeholder="Juan Angelo Dela Cruz" size="50" required>
+                    <br>
+                    <label for="email" id="email-label">Email (required): </label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" size="20" required>
+                    <br>
+                    <label for="number" id="number-label">Age (required): </label>
+                    <input type="number" id="number" name="age" min="11" max="100" placeholder="22" required>
+                </fieldset>
+
+                <!-- Fieldset for program info -->
+                <fieldset>
+                    <legend>Program</legend>
+                    <label for="dropdown">What is your program?</label>
+                    <select id="dropdown" name="dropdown">
+                        <option value="bali">BA Literature</option>
+                        <option value="bama">BA Media Arts</option>
+                        <option value="baps">BA Political Science</option>
+                        <option value="bap">BA Psychology</option>
+                        <option value="bse">BS Economics</option>
+                        <option value="bsam">BS Applied Mathematics</option>
+                        <option value="bsb">BS Biology</option>
+                        <option selected value="bscs">BS Computer Science</option>
+                        <option value="bsa">BS Accountancy</option>
+                        <option value="bsm">BS Management</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Cafe Opening Feedback</legend>
+                    <label for="radio-button">Would you be open to having a cafe within the university?</label>
+                    
+                    <input type="radio" id="yes-option" name="cafe-opening" value="yes" checked="checked">
+                    <label for="yes-option">Yes</label>
+
+                    <input type="radio" id="no-option" name="cafe-opening" value="no">
+                    <label for="yes-option">No</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>If yes, what food options would you like to see in the menu? (Check all that apply)</legend>
+                    
+                    <input type="checkbox" id="coffee" name="coffee" value="coffee">
+                    <label for="coffee">Coffee Drinks</label>
+
+                    <input type="checkbox" id="non-coffee" name="non-coffee" value="non-coffee">
+                    <label for="non-coffee">Non-Coffee Drinks</label>
+
+                    <input type="checkbox" id="juice" name="juice" value="juice">
+                    <label for="juice">Juice</label>
+                    
+                    <input type="checkbox" id="sodas" name="sodas" value="sodas">
+                    <label for="sodas">Sodas</label>
+                    
+                    <input type="checkbox" id="pastries" name="pastries" value="pastries">
+                    <label for="pastries">Pastries (like cookies, cakes, etc.)</label>
+                </fieldset>
+
+                <br>
+                <label for="comments">Any comments or suggestions?</label>
+                <br>
+                <textarea id="comments" name="comments" cols="20" rows="5" placeholder="Enter your comments here..."></textarea>
+            
+                <br><br>
+                <button type="submit" id="submit">Submit Form</button>
+            </form>
+        </main>
+    </body>
+</html>

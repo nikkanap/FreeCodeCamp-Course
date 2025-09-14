@@ -1,0 +1,3 @@
+Free Code Camp:
+Computer Commands
+Shift + Alt + F -> makes code prettier for a project

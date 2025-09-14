@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Hotel Feedback Form</title>
+    </head>
+    <body>
+        <header>
+        <h1>Hotel Feedback Form</h1>
+        <p>Thank you for staying with us. Please provide feedback on your recent stay. </p>
+        </header>
+
+        <main>
+            <!-- creating a form element to store/add input elements -->
+            <form method="POST" action="https://hotel-feedback.freecodecamp.org">
+
+                <!-- Fieldset 1: contains the stuff for personal info; fieldsets allow us to add legends to it too -->
+                <fieldset>
+                    <legend>Personal Information</legend> <!-- Legend shows up on the fieldset box border -->
+
+                    <!-- Name -->
+                    <label for="full-name">Name (required):</label>
+                    <input type="text" id="full-name" name="name" placeholder="Ex. John Doe" required size="20"> <!-- text input (with size 20 characters)-->
+
+                    <!-- Email -->
+                    <label for="email">Email address (required):</label>
+                    <input
+                        placeholder="example@email.com" 
+                        required
+                        id="email"
+                        type="email"
+                        name="email"
+                        size="20"
+                    /> <!-- email input with size 10 characters and a placeholder value -->
+
+                    <!-- Age -->
+                    <label for="age">Age (optional):</label>
+                    <input type="number" name="age" id="age" min="3" max="100" /> <!-- number type input with values ranging between 3 to 100 -->
+                </fieldset>
+
+                <!-- creating another fieldset for a different section of the form -->
+                <fieldset>
+                    <legend>Was this your first time at our hotel?</legend> 
+                    <!-- creating a yes-no radio button input -->
+                    <label for="yes-option">Yes</label>
+                    <input id="yes-option" type="radio" name="hotel-stay" />
+                    <label for="no-option">No</label>
+                    <input id="no-option" type="radio" name="hotel-stay" />
+                </fieldset>
+
+                <!-- this fieldset uses checkboxes -->
+                <fieldset>
+                    <legend>
+                        Why did you choose to stay at our hotel? (Check all that apply)
+                    </legend>
+
+                    <!-- checkbox option 1 -->
+                    <label for="ads">Social Media Ads</label>
+                    <input type="checkbox" id="ads" name="ads" value="ads" />
+
+                    <!-- checkbox option 2 -->
+                    <label for="recommendation">Personal Recommendation</label>
+                    <input type="checkbox" id="recommendation" name="recommendation" value="recommendation" />
+
+                    <!-- checkbox option 3 -->
+                    <label for="location">Location</label>
+                    <input type="checkbox" id="location" name="location" value="location" />
+
+                    <!-- checkbox option 4 (where this chechbox is checked/selected) -->
+                    <label for="reputation">Reputation</label>
+                    <input checked type="checkbox" id="reputation" name="reputation" value="reputation" />
+
+                    <!-- checkbox option 5 -->
+                    <label for="price">Price</label>
+                    <input type="checkbox" id="price" name="price" value="price" />
+                </fieldset>
+
+                <!-- this fieldset uses dropdown options -->
+                <fieldset>
+                    <legend>Ratings</legend>
+
+                    <label for="service">How was the service?</label>
+                    <select name="service" id="service"> <!-- we make a dropdown using the select element -->
+                        <option value="poor">Poor</option>
+                        <option value="satisfactory">Satisfactory</option>
+                        <option value="good">Good</option>
+                        <option value="very-good">Very Good</option>
+                        <option selected value="excellent">Excellent</option> <!-- this option of the dropdown is selected -->
+                    </select>
+
+                    <label for="food">How was the food?</label>
+                    <select name="food" id="food">
+                        <option value="poor">Poor</option>
+                        <option value="satisfactory">Satisfactory</option>
+                        <option value="good">Good</option>
+                        <option value="very-good">Very Good</option> 
+                        <option selected value="excellent">Excellent</option>  <!-- this option of the dropdown is selected -->
+                    </select>
+                </fieldset>
+
+                 <!-- we make a comments portion using textarea -->
+                <label for="comments">Other Comments?</label>
+                <textarea cols="30" rows="10" name="comments" id="comments"></textarea>  <!-- we get to specify the no. of rows and cols presented -->
+
+                 <!-- submit form button -->
+                <button type="submit">Submit</button>
+            </form>
+             <!-- end of form -->
+        </main>
+        <!-- end of main -->
+    </body>
+</html>
